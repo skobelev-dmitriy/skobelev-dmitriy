@@ -9,6 +9,7 @@
 [![kadra-ai.ru](https://img.shields.io/badge/kadra--ai.ru-студия-e3cfa0?style=for-the-badge)](https://kadra-ai.ru)
 [![Кейсы](https://img.shields.io/badge/Кейсы-смотреть-2b2724?style=for-the-badge)](https://kadra-ai.ru/keysy)
 [![Telegram](https://img.shields.io/badge/Telegram-@skobelev__muine-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/skobelev_muine)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-skobelevdmitriy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/skobelevdmitriy)
 
 </div>
 
@@ -46,6 +47,6 @@
 
 <div align="center">
 
-Нужен сайт, бот или приложение? Пишите в [Telegram](https://t.me/skobelev_muine) или на [kadra-ai.ru](https://kadra-ai.ru).
+Нужен сайт, бот или приложение? Пишите в [Telegram](https://t.me/skobelev_muine), [LinkedIn](https://www.linkedin.com/in/skobelevdmitriy) или на [kadra-ai.ru](https://kadra-ai.ru).
 
 </div>
